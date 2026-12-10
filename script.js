@@ -17,7 +17,7 @@ contactForm.addEventListener("submit", function (event) {
     formStatus.textContent = "Sending your message...";
 
     emailjs.sendForm(
-        "service_yzn17ie",
+        "service_o96d0zb",
         "template_0pcfq49",
         contactForm
     )
